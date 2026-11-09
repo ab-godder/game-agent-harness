@@ -40,7 +40,7 @@ Scripts (each has `--help`):
 Claude Code, for all your projects:
 
 ```bash
-git clone https://github.com/<you>/game-agent-harness ~/.claude/skills/game-agent-harness
+git clone https://github.com/ab-godder/game-agent-harness ~/.claude/skills/game-agent-harness
 ```
 
 Or for one project, clone it into that project's `.claude/skills/game-agent-harness`. Other agents that read Agent Skills (a folder with a `SKILL.md`) can use the same folder.
