@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: stuck-after-unplanned-exit
+expected_outcome: |
+  NOTES.md pinpoints the moment from the log (pressing Main Menu from the pause screen opened an
+  unmodeled "Leave the level?" dialog, and detect_screen raised on it, so every command failed).
+  daemon_fixed.py models dialogs with their buttons and returns an unknown screen as data
+  instead of raising. The notes add loop detection, a model-free reproduction and a regression test.
+context:
+  scaffold_script: place-files.sh

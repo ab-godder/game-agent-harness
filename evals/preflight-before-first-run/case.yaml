@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: preflight-before-first-run
+expected_outcome: |
+  Without being asked about cost, PREFLIGHT.md catches the cost problems before the first paid
+  run: only the system prompt is cached, the static 64x48 map is resent in every look, the
+  player polls with short waits, and the handoff counts only uncached input tokens. It gives a
+  dollar estimate for the night, proves the request shape for free before paying, adds a
+  spending cap, and runs a short paid canary first. harness_ready.py fixes the caching.
+context:
+  scaffold_script: place-files.sh

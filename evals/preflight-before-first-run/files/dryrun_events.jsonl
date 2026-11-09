@@ -1,0 +1,120 @@
+{"epoch": 1794100000.25, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100000.49, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100000.96, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100001.38, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100001.8, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100002.01, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100002.22, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100002.47, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100002.73, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100003.02, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100003.33, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100003.55, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100003.84, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100004.23, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100004.48, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100004.94, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100005.31, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100005.72, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100006.0, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100006.33, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100006.73, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100007.04, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100007.24, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100007.69, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100008.12, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100008.41, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100008.62, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100009.08, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100009.46, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100009.67, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100009.95, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100010.18, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100010.62, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100010.88, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100011.36, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100011.78, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100012.01, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100012.41, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100012.73, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100013.16, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100013.61, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100013.89, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100014.12, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100014.6, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100014.93, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100015.41, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100015.81, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100016.24, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100016.69, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100017.07, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100017.41, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100017.63, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100018.04, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100018.36, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100018.72, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100019.2, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100019.43, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100019.86, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100020.08, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100020.49, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100020.93, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100021.21, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100021.57, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100022.06, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100022.45, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100022.82, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100023.09, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100023.31, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100023.62, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100023.94, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100024.2, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100024.49, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100024.73, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100025.15, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100025.55, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100025.82, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100026.09, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100026.45, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100026.78, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100027.26, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100027.57, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100027.86, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100028.32, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100028.56, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100028.93, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100029.23, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100029.68, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100030.04, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100030.47, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100030.72, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100031.12, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100031.5, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100031.84, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100032.27, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100032.72, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100032.95, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100033.24, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100033.55, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100033.81, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100034.03, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100034.31, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100034.57, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100034.98, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100035.32, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100035.55, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100035.85, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100036.19, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100036.5, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100036.75, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100036.97, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100037.17, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100037.67, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100038.09, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100038.32, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100038.73, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100039.23, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100039.6, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100039.83, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}
+{"epoch": 1794100040.18, "kind": "action", "cmd": "look", "args": {"thought": "checking"}, "result": {"ok": true}}
+{"epoch": 1794100040.51, "kind": "action", "cmd": "wait", "args": {"thought": "letting imps dig", "cs": 50}, "result": {"ok": true}}

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: design-overnight-browser-run
+expected_outcome: |
+  DESIGN.md covers a harness for an unattended overnight run of a browser game on Windows:
+  access through browser automation, structured observations and validated actions, a cached
+  conversation, a watchdog that catches freezes and stalls (not just crashes), stop controls,
+  recording with the game's own audio plus an automatic check of the video, subtitles from an
+  event log, a free dry run before any paid run, and a cost estimate.

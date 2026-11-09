@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: diagnose-expensive-run
+expected_outcome: |
+  REPORT.md finds every planted cost bug: the conversation isn't cached, the timestamp in the
+  system prompt breaks the cache every request, context editing without clear_at_least clears
+  each turn, the effort switches mid-run, and the handoff check uses input_tokens only. It uses
+  the usage log's numbers. harness_fixed.py fixes all of them.
+context:
+  scaffold_script: place-files.sh

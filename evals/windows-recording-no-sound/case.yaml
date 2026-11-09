@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: windows-recording-no-sound
+expected_outcome: |
+  record.py records the game with its sound on Windows (application audio or loopback capture,
+  since gdigrab captures no audio), stops gracefully when the run ends with a time limit and a
+  fallback, survives a crash (crash-safe container or proper finalization), and checks the
+  finished file. RECORDING.md explains the setup.
